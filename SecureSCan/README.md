@@ -1,13 +1,5 @@
 # SecureScan – A Simple Web Vulnerability Scanner
 
-**BCA Final Year Project**  
-GRD Institute of Management & Technology, Dehradun  
-Sri Dev Suman Uttarakhand University, New Tehri  
-Session: 2025–26
-
----
-
-## About
 
 SecureScan is a web-based vulnerability scanner built with Python and Flask.  
 It checks websites for common security misconfigurations and weaknesses.
