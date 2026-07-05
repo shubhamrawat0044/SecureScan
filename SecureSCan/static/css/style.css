@@ -1,0 +1,57 @@
+body {
+  background-color: #f4f6f9;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.navbar {
+  border-bottom: 2px solid #198754;
+}
+
+.card {
+  border-radius: 12px;
+  border: none;
+}
+
+.input-group-lg .form-control {
+  font-size: 1rem;
+}
+
+.severity-badge {
+  font-size: 0.78rem;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.badge-Critical { background-color: #dc3545; color: #fff; }
+.badge-High     { background-color: #fd7e14; color: #fff; }
+.badge-Medium   { background-color: #ffc107; color: #212529; }
+.badge-Low      { background-color: #0dcaf0; color: #212529; }
+
+.finding-card {
+  border-left: 5px solid #dee2e6;
+  border-radius: 8px;
+  background: #fff;
+  transition: box-shadow 0.2s;
+}
+
+.finding-card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.finding-card.Critical { border-left-color: #dc3545; }
+.finding-card.High     { border-left-color: #fd7e14; }
+.finding-card.Medium   { border-left-color: #ffc107; }
+.finding-card.Low      { border-left-color: #0dcaf0; }
+
+.summary-card {
+  border-radius: 12px;
+  color: #fff;
+  padding: 18px 24px;
+}
+
+.summary-card.Critical { background: linear-gradient(135deg, #dc3545, #c82333); }
+.summary-card.High     { background: linear-gradient(135deg, #fd7e14, #e8690b); }
+.summary-card.Medium   { background: linear-gradient(135deg, #ffc107, #e0a800); color: #212529; }
+.summary-card.Low      { background: linear-gradient(135deg, #0dcaf0, #0aa8cc); color: #212529; }
